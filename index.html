@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang=en class=page><meta charset=UTF-8><meta name=viewport content="width=device-width, initial-scale=1.0"><title>THE MET</title><meta name=description content="Explore The Metropolitan Museum of Art: museum hours, exhibitions, online experiences, and contact information."><link rel=icon href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏛️</text></svg>"><link rel=preconnect href=https://fonts.googleapis.com><link rel=preconnect href=https://fonts.gstatic.com crossorigin=anonymous><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&amp;family=Roboto:wght@400;700&amp;display=swap" rel=stylesheet><link rel=stylesheet href=layout_landing-page.07f95b41.css><body class=page__body>
+<!DOCTYPE html><html lang=en class=page><meta charset=UTF-8><meta name=viewport content="width=device-width, initial-scale=1.0"><title>THE MET</title><meta name=description content="Explore The Metropolitan Museum of Art: museum hours, exhibitions, online experiences, and contact information."><link rel=icon href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏛️</text></svg>"><link rel=preconnect href=https://fonts.googleapis.com><link rel=preconnect href=https://fonts.gstatic.com crossorigin=anonymous><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&amp;family=Roboto:wght@400;700&amp;display=swap" rel=stylesheet><link rel=stylesheet href=layout_landing-page.4172c083.css><body class=page__body>
     
     <header class=header>
       <div class=header__top>
@@ -65,16 +65,17 @@
 
       <div class=menu__contacts>
         <div class=menu__phones>
-          <p class=menu__tel>
+          <a class=menu__tel href=tel:+12125357710>
             The Met Fifth Avenue
             <br>
             +1 212-535-7710
-          </p>
-          <p class=menu__tel>
+          </a>
+
+          <a class=menu__tel href=tel:+12129233700>
             The Met Cloisters
             <br>
             +1 212-923-3700
-          </p>
+          </a>
         </div>
 
         <a href=tel:+12125357710 class=menu__call-to-order>
@@ -292,7 +293,7 @@
             </div>
           </div>
 
-          <form class=contact__form action=# method=post>
+          <form class=contact__form onsubmit="this.reset(); return false;">
             <input class=contact__input name=name autocomplete=name placeholder="Your name" required>
 
             <input class=contact__input type=email name=email autocomplete=email placeholder="Email (name@example.com)" required>
